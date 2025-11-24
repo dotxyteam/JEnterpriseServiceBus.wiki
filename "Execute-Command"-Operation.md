@@ -1,15 +1,24 @@
-This operation allows you to execute a system command in "command line" mode.
+This operation allows to execute a system command in "command line" mode.
 
-Settings
+# Settings
 
-executable
+## Asynchronously
+
+Whether the operation simply starts the command process without waiting for its completion (otherwise the plan execution is blocked until the command is completed or the timeout is exceeded).
+
+## (Next Setting)
+
+### executable
 
 The path to the command's executable file.
 
-arguments
+### arguments
 
 The list of arguments passed to the command.
 
-timeoutMilliseconds
+### timeoutMilliseconds
+Maximum execution time (milliseconds) for the command. The command process is terminated if its lifetime exceeds this time. This timeout is infinite by default, if its value is zero, or if it is negative.
 
-...
+### workingDirectoryPath
+
+Specifies the directory from which the command is executed. By default, the current directory is used.
