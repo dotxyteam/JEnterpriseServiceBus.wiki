@@ -2,10 +2,10 @@ This operation allows to launch the execution of a plan.
 
 # Settings
 
-Plan
+## Plan
 
 Allows to choose the plan to execute.
 
-(Next Parameter)
+## (Next Setting)
 
 Allows to specify, if applicable, the input data for the plan to be executed.
