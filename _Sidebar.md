@@ -1,4 +1,4 @@
-# Palettes
+# Operation Palettes
 * General
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
   * [Log](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Log%22-Operation)
