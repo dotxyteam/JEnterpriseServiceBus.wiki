@@ -4,4 +4,5 @@
   * [Log](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Log%22-Operation)
   * [Evaluate](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Evaluate%22-Opertaion)
   * [Sleep](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Sleep%22-Operation)
+  * [Execute Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Execute-Plan%22-Operation)
 * "File System" Palette
