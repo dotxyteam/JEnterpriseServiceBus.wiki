@@ -1,0 +1,1 @@
+This operation performs no action. It serves to specify dummy steps in the plan execution graphs.
