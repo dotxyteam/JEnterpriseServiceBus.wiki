@@ -1,9 +1,9 @@
 This operation displays messages in the console.
 
-## Settigs
+# Settigs
 
-### message
+## message
 The content of the text message to display.
 
-### level
+## level
 The message category.
