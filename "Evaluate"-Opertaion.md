@@ -15,3 +15,7 @@ Allows to specify the composition of the value, which can be simple (primitive o
 # Input
 
 Allows to specify the value based on its structure.
+
+# (Operation Result)
+
+Value based on structure and calculated from input data.
