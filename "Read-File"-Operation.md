@@ -11,5 +11,6 @@ This is the file reading mode, which can be textual (read characters) or binary 
 Specifies the file path.
 
 ## charsetName
+NOTE: This parameter is available only if the mode is text-based.
 
 Corresponds to the character set / encoding used. The system value is used by default.
