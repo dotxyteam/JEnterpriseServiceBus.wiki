@@ -14,3 +14,4 @@
   * [Copy File/Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Copy-File-or-Directory%22-Operation)
   * [Move File/Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Move-File-or-Directory)
   * [Delete File/Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Delete-File-or-Directory%22-Operation)
+  * [Inspect Resource](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Inspect-Resource%22-Operation)
