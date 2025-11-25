@@ -22,3 +22,22 @@ Maximum execution time (milliseconds) for the command. The command process is te
 ### workingDirectoryPath
 
 Specifies the directory from which the command is executed. By default, the current directory is used.
+
+# (Operation Result)
+NOTE: This result is only available if the operation is asynchronous.
+
+## exitCode
+
+Integer exit status.
+
+## output
+
+Text available in the standard output.
+
+## error
+
+Text available in the error output.
+
+## timedOut
+
+Indicates whether the maximum execution time has been exceeded.
