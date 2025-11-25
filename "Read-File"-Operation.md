@@ -2,7 +2,7 @@ This operation loads contents of a file and makes it available.
 
 # Mode
 
-This is the file reading mode, which can be text (read characters) or binary (read bytes).
+This is the file reading mode, which can be textual (read characters) or binary (read bytes).
 
 # (Next Setting)
 
