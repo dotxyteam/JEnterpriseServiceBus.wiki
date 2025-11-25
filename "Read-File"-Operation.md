@@ -14,3 +14,9 @@ Specifies the file path.
 NOTE: This parameter is available only if the mode is text-based.
 
 Corresponds to the character set / encoding used. The system value is used by default.
+
+# (Operation Result)
+
+## text/data
+
+Data (textual or binary, depending on the mode) retrieved from the file.
