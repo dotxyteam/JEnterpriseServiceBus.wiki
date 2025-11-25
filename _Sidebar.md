@@ -10,3 +10,4 @@
 * "File System" Palette
   * [Read File](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Read-File%22-Operation)
   * [Write File](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Write-File%22-Operation)
+  * [Create Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Create-Directory%22-Operation)
