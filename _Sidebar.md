@@ -8,4 +8,4 @@
   * [Execute Command](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Execute-Command%22-Operation)
   * [Fail](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Fail%22-Operation)
 * "File System" Palette
-  * ...
+  * [Read File](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Read-File%22-Operation)
