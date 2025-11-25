@@ -13,3 +13,4 @@
   * [Create Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Create-Directory%22-Operation)
   * [Copy File/Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Copy-File-Directory%22-Operation)
   * [Move File/Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Move-File-Directory)
+  * [Delete File/Directory](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Delete-File-Directory%22-Operation)
