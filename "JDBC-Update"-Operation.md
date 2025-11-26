@@ -13,3 +13,8 @@ This corresponds to the text of the SQL command (which may be parameterized).
 
 # Input
 This allows to specify the parameter values ​​for the statement.
+
+# (Operation Result)
+
+## affectedRowCount
+The number of rows affected by the execution of the SQL command.
