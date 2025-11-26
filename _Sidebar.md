@@ -17,3 +17,4 @@
   * [Inspect Resource](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Inspect-Resource%22-Operation)
 * "JDBC" Palette
   * [JDBC Query](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Query%22-Operation)
+  . [JDBC Update](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Update%22-Operation)
