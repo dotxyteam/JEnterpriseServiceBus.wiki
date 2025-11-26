@@ -16,3 +16,6 @@ This corresponds to the text of the SQL query, which may be parameterized.
 
 # Input
 This allows to specify the parameter values ​​for the query.
+
+# (Operation Result)
+List of rows resulting from the query execution.
