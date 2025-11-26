@@ -18,4 +18,4 @@ Corresponds to the procedure to be executed.
 Allows to specify the input parameter values ​​for the procedure.
 
 # (Operation Result)
-Output parameter values of the procedure.
+Output parameter values for the procedure.
