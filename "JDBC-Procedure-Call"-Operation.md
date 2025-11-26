@@ -6,7 +6,7 @@ This operation allows to execute a stored procedure.
 This corresponds to the JDBC connection to use.
 
 ## Catalog
-Optionally specifies the name of the catalog in which the procedure is defined.
+Optionally specifies the name of the catalog in which the procedure is located.
 
 ## Schema
 Optionally specifies the name of the schema in which the procedure is defined.
