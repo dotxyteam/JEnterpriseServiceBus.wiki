@@ -9,10 +9,10 @@ This corresponds to the JDBC connection to use.
 This allows to manually define or (re)generate the query parameter list. Automated updating of this list can be enabled.
 
 ## Column Definitions
-This allows you to (re)generate the list of columns that will be output by the query. Automated updating of this list can be enabled.
+This allows to (re)generate the list of columns that will be output by the query. Automated updating of this list can be enabled.
 
 ## Statement
-This corresponds to the text of the SQL query, which may be parameterized.
+This corresponds to the text of the SQL query (which may be parameterized).
 
 # Input
 This allows to specify the parameter values ​​for the query.
