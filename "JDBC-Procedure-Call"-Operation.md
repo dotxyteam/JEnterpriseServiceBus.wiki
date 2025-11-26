@@ -15,7 +15,7 @@ Optionally specifies the name of the schema in which the procedure is defined.
 Corresponds to the procedure to be executed.
 
 # Input
-This allows to specify the input parameter values ​​for the procedure.
+Allows to specify the input parameter values ​​for the procedure.
 
 # (Operation Result)
 Output parameter values of the procedure.
