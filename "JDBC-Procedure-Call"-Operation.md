@@ -3,19 +3,25 @@ This operation allows to execute a stored procedure.
 # General
 
 ## Connection
-This corresponds to the JDBC connection to use.
-
-## Catalog
-Optionally specifies the name of the catalog in which the procedure is located.
-
-## Schema
-Optionally specifies the name of the schema in which the procedure is defined.
+Corresponds to the JDBC connection to use.
 
 ## Procedure
-Corresponds to the procedure to be executed.
+The procedure to be executed.
+
+### (Choose)
+Allows to select the procedure.
+
+#### Catalog
+Optionally specifies the name of the catalog in which the procedure is located.
+
+#### Schema
+Optionally specifies the name of the schema in which the procedure is defined.
+
+### Parameters
+Corresponds to the list of the procedure parameters.
 
 # Input
 Allows to specify the input parameter values ​​for the procedure.
 
 # (Operation Result)
-Output parameter values ​​obtained during the execution of the procedure.
+Output parameter values ​​obtained after the execution of the procedure.
