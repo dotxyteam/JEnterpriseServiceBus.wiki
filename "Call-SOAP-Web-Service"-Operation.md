@@ -9,7 +9,7 @@ Corresponds to the XML-based description of the web service.
 Allows to select the service (primary container or base entity) hosting the Web service function to be executed.
 
 ## Port
-Allows you to select the set (subcategory of the service) containing the Web service function to be executed.
+Allows to select the set (subcategory of the service) containing the Web service function to be executed.
 
 ## Operation
 Allows to identify the Web service function to be executed.
