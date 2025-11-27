@@ -1,4 +1,4 @@
-This operation allows to query a SOAP Web service.
+This operation allows to query a SOAP-based Web service.
 
 # General
 
