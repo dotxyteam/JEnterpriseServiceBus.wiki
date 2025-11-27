@@ -25,3 +25,4 @@
   * [Generate XML](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Generate-XML%22-Operation)
 * REST
   * [Call REST API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-REST-API%22-Operation)
+  * [Call SOAP Web Service](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-SOAP-Web-Service%22-Operation)
