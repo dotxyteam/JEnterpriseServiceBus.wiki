@@ -14,4 +14,4 @@ Allows to override the default API address by providing a custom URL prefix.
 # (Operation Result)
 
 ## result
-The structured data resulting from the execution of the query.
+The structured data resulting from the execution of the operation.
