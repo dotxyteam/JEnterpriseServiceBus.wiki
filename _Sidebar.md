@@ -20,3 +20,6 @@
   * [JDBC Update](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Update%22-Operation)
   * [JDBC Generic](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Generic%22-Operation)
   * [JDBC Procedure Call](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Procedure-Call%22-Operation)
+* "XML" Palette
+  * [Parse XML](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Parse-XML%22-Operation)
+  * [Generate XML](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Generate-XML%22-Operation)
