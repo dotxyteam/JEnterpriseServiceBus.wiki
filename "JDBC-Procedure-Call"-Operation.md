@@ -20,6 +20,9 @@ Optionally specifies the name of the schema in which the procedure is defined.
 ### Parameters
 Corresponds to the list of the procedure parameters.
 
+### Call Query String
+Corresponds to the statement used to call the procedure.
+
 # Input
 Allows to specify the input parameter values ​​for the procedure.
 
