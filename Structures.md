@@ -9,6 +9,9 @@ An element is either simple (predefined type) or structured (user-defined type).
 
 Other element attributes are:
 
+* **Name**:
+The identifier (unique in the structure) of the element.
+
 * **Optional**:
 Indicates whether the value is optional.
 
