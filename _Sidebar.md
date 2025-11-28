@@ -14,6 +14,7 @@
   * [Schedule](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Schedule%22-Activator)
   * [Watch File System](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Watch-File-System%22-Activator)
   * [Read Command Line](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Read-Command-Line%22-Activator)
+  * [Receive REST Request](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Receive-REST-Request%22-Activator)
 # Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
