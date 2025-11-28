@@ -1,6 +1,7 @@
 # Assets
   * [Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
   * [Folder](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
+  * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
 # Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
