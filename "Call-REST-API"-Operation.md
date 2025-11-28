@@ -15,4 +15,4 @@ Allows to override the default API address by providing a custom URL prefix.
 NOTE: In case of an error, the thrown exception will have the type specified in the OpenAPI Description resource (click on: General/Structure/Operation/Response(s)...).
 
 ## result
-The structured data resulting from the execution of the operation.
+The structured data resulting from the execution of the API operation.
