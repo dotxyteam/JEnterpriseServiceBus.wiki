@@ -9,8 +9,8 @@ Allows to define the structure of the plan's inputs.
 # Output Structure
 Allows to define the structure of the plan's outputs.
 
-# (Input Plan)
+# (Plan Input)
 Depends on the input structure.
 
-# (Output Plan)
+# (Plan Output)
 Depends on the output structure.
