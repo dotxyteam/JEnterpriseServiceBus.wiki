@@ -20,4 +20,5 @@ Allows to override the address (or connection point) of the Web service by provi
 # (Operation Result)
 NOTE: In case of an error, the thrown exception will have the type specified in the WSDL resource (click on: General/Structure/Service/Operation/Fault(s)...).
 
+## result
 The structured data resulting from the execution of the Web service function.
