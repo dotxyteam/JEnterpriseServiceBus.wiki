@@ -9,7 +9,7 @@ The name of the OpenAPI description.
 Allows to retrieve the OpenAPI description from a file or via an URL.
 
 # Structure
-Allows to view the API operations.
+Allows to view the API's content.
 
 # Source
 Corresponds to the text content (JSON or YAML) of the OpenAPI description.
