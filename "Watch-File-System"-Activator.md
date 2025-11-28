@@ -18,3 +18,23 @@ Allows to select the type of resource (file and/or directory) that triggers even
 
 ## Events
 Allows to enable/disable the different triggering events.
+
+# (Plan Input)
+
+## creationEvent
+Boolean indicating whether the activation is due to resource creation.
+
+## deletionEvent
+Boolean indicating whether the activation is due to resource deletion.
+
+## modificationEvent
+Boolean indicating whether the activation is due to resource modification.
+
+## overflowEvent
+Boolean indicating whether the activation is due to the suppression of more significant events.
+
+## path
+Corresponds to the path to the resource that triggered the activation.
+
+## resourceKind
+Corresponds to the type of resource (file or directory) that triggered the activation.
