@@ -1,9 +1,11 @@
 # Assets
   * [Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
   * [Folder](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
+# Ressources
   * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
   * [JDBC Connection](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/JDBC-Connection)
   * [XSD](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/XSD)
+  * [OpenAPI Description](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/OpenAPI-Description)
 # Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
