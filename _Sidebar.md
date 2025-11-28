@@ -1,3 +1,5 @@
+# Assets
+  * [Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
 # Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
