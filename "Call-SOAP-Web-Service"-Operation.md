@@ -18,4 +18,6 @@ Allows to identify the Web service function to be executed.
 Allows to override the address (or connection point) of the Web service by providing a custom URL prefix.
 
 # (Operation Result)
+NOTE: In case of an error, the thrown exception will have the type specified in the WSDL resource (click on: General / Structure / Service / Operation / Fault(s)...).
+
 The structured data resulting from the execution of the Web service function.
