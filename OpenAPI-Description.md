@@ -12,7 +12,7 @@ Allows to retrieve the OpenAPI description from a file or via an URL.
 Allows to view the API operations.
 
 # Source
-COrresponds to the text content (JSON or YAML) of the OpenAPI description.
+Corresponds to the text content (JSON or YAML) of the OpenAPI description.
 
 # Note
 Free text to document the OpenAPI description.
