@@ -6,6 +6,8 @@
   * [JDBC Connection](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/JDBC-Connection)
   * [XSD](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/XSD)
   * [OpenAPI Description](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/OpenAPI-Description)
+  * [WSDL](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/WSDL)
+  * [HTTP Server](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/HTTP-Server)
 # Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
