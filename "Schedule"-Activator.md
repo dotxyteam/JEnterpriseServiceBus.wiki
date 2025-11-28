@@ -23,3 +23,8 @@ Allows to specify the repetition frequency.
 
 ### End At
 Allows to specify the end date/time of the repetition.
+
+# (Plan Input)
+
+## activationMoment
+Corresponds to the date/time of the activation.
