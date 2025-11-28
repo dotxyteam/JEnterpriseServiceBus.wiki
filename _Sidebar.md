@@ -12,6 +12,7 @@
   * [Launch At Startup](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Launch-At-Startup%22-Activator)
   * [(Sub‐Plan)](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Sub%E2%80%90Plan%22-Activator)
   * [Schedule](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Schedule%22-Activator)
+  * [Watch File System](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Watch-File-System%22-Activator)
 # Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
