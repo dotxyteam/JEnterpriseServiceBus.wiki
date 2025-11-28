@@ -8,6 +8,8 @@
   * [OpenAPI Description](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/OpenAPI-Description)
   * [WSDL](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/WSDL)
   * [HTTP Server](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/HTTP-Server)
+# Activators
+  * [Launch At Startup](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Launch-At-Startup%22-Activator)
 # Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
