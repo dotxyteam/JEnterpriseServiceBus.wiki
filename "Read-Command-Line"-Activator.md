@@ -14,4 +14,4 @@ Corresponds to the text contained in the command line (without the trailing newl
 # (Plan Output)
 
 ## result
-Allows to optionally specify the content of the text that will be returned by the command and displayed in terminal connected to standard system output (or the console).
+Allows to optionally specify the content of the text that will be returned by the command and sent to the standard system output (or the console).
