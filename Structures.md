@@ -1,30 +1,25 @@
 These are user-defined data types.
 
-There different types of structures:
+There are several types:
 
-* Classic
-
+# Classic
 Allows to group different types of data (using elements) under the same name.
 
 An element is either simple (predefined type) or structured (user-defined type).
 
 Other element attributes are:
 
-      * Optional
+* **Optional**:
 Indicates whether the value is optional.
 
-* *** Default Value Expression
-* An optional expression (null otherwise) used to calculate a default value.
+* **Optional / Default Value Expression**:
+An expression used to calculate a default value (null otherwise).
 
-* ** Multiple
-* Indicates whether the value is multiple (0 to n elements) or not.
+* **Multiple**:
+Indicates whether the value is multiple (0 to n elements) or not.
 
+# Enumeration
+Allows to restrict possible values ​​to a set of named constants (enumeration items).
 
-* There different types of elements:
-
-
-* * Enumeration
-* Allows to restrict possible values ​​to a set of named constants (enumeration items).
-
-* * Reference Structure
-* Doesn't actually define a data type. Rather, it allows to reference another structure.
+# Reference Structure
+Does not actually define a data type. It rather allows to reference another structure.
