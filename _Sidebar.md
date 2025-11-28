@@ -1,5 +1,6 @@
-# [Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
-# [Folder](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
+# Assets
+  * [Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
+  * [Folder](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
 # Ressources
   * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
   * [JDBC Connection](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/JDBC-Connection)
