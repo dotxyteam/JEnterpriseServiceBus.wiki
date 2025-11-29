@@ -3,7 +3,7 @@ Welcome to the JEnterpriseServiceBus wiki!
 # Concepts
 
 * JESB allows to develop one **solution** at a time.
-* Each **solution** is composed of **plans** and **resources**.
+* Each **solution** is composed of **plans** and **resources** organized into **folders**.
 * Each **plan** has its own activation mode (**activator**).
 * **Resources** are shared configurations referenced by **plans** or other **resources**.
 
