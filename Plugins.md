@@ -4,10 +4,12 @@ It is also possible to develop your own plugins directly within the JESB GUI. Th
 
 Note that within a plugin, the Parameter/Attribute/Property of an Operation/Activator/Resource can be of different types:
 
-* **Simple**: the values ​​have a predefined type and can be variants (linked to an environment variable).
+* **Simple**: the values ​​have a predefined type and can be variant (linked to an [environment variable](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Solution#environment-settings)).
 
-* **Dynamic**: the values ​​are calculated dynamically during execution and can have a complex structure. * Enumeration: possible values ​​are restricted to a list of constants and can be variants (bound to an environment variable).
+* **Dynamic**: the values ​​are calculated dynamically during execution and can have a complex structure. 
 
-* **Reference**: values ​​are then pointers to other elements of the solution.
+* **Enumeration**: possible values ​​are restricted to a list of constants and can be variant (linked to an [environment variable](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Solution#environment-settings)).
 
-* **Group**: each value is then a grouping of other values.
+* **Reference**: the values ​​are then pointers to other elements of the solution.
+
+* **Group**: each value is a grouping of other values.
