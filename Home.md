@@ -8,7 +8,7 @@ Welcome to the JEnterpriseServiceBus wiki!
 * **Resources** are shared configurations referenced by **plans** or other **resources**.
 
 Please follow the links below for more information about:
-* [Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Solution)
+* [Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Solution) (dependencies, environment settings, ...)
 * [Plans](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
 * [Folders](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
 
