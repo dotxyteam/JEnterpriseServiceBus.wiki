@@ -1,8 +1,17 @@
 Welcome to the JEnterpriseServiceBus wiki!
 
-# Assets
-  * [Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
-  * [Folder](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
+# Concepts
+
+* JESB allows to develop one **solution** at a time.
+* Each **solution** is composed of **plans** and **resources**.
+* Each **plan** has its own activation mode (**activator**).
+* **Resources** are shared configurations referenced by **plans** or other **resources**.
+
+Please follow the links below for more information on:
+* [Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Solution)
+* [Plans](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
+* [Folders](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
+
 # Ressources
   * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
   * [JDBC Connection](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/JDBC-Connection)
@@ -47,3 +56,4 @@ Welcome to the JEnterpriseServiceBus wiki!
   * [Call REST API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-REST-API%22-Operation)
 * SOAP
   * [Call SOAP Web Service](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-SOAP-Web-Service%22-Operation)
+# [The Java API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Java-API)
