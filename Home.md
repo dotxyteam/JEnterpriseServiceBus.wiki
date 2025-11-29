@@ -57,5 +57,5 @@ Please follow the links below for more information on:
 * SOAP
   * [Call SOAP Web Service](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-SOAP-Web-Service%22-Operation)
 # Other Considerations
-* [The Java API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Java-API)
 * [Plugins](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plugins)
+* [The Java API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Java-API)
