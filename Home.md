@@ -7,10 +7,10 @@ Welcome to the JEnterpriseServiceBus wiki!
 * Each **plan** has its own activation mode (**activator**).
 * **Resources** are shared configurations referenced by **plans** or other **resources**.
 
-Please follow the links below for more information on:
-* [Solution](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Solution)
-* [Plan](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
-* [Folder](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
+Please follow the links below for more information about:
+* [Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Solution)
+* [Plans](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
+* [Folders](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
 
 # Ressources
   * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
