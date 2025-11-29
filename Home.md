@@ -12,14 +12,14 @@ Please follow the links below for more information about:
 * [Plans](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
 * [Folders](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
 
-# Ressources
+# Built-in Ressources
   * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
   * [JDBC Connection](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/JDBC-Connection)
   * [XSD](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/XSD)
   * [OpenAPI Description](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/OpenAPI-Description)
   * [WSDL](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/WSDL)
   * [HTTP Server](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/HTTP-Server)
-# Activators
+# Built-in Activators
   * [Launch At Startup](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Launch-At-Startup%22-Activator)
   * [(Sub‐Plan)](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Sub%E2%80%90Plan%22-Activator)
   * [Schedule](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Schedule%22-Activator)
@@ -27,7 +27,7 @@ Please follow the links below for more information about:
   * [Read Command Line](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Read-Command-Line%22-Activator)
   * [Receive REST Request](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Receive-REST-Request%22-Activator)
   * [Receive SOAP Request](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Receive-SOAP-Request%22-Activator)
-# Operations 
+# Built-in Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
   * [Log](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Log%22-Operation)
