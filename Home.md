@@ -56,6 +56,8 @@ Please follow the links below for more information about:
   * [Call REST API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-REST-API%22-Operation)
 * SOAP
   * [Call SOAP Web Service](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-SOAP-Web-Service%22-Operation)
+# Composite Steps
+* [Loop](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Loop)
 # Other Considerations
 * [Plugins](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plugins)
 * [The Java API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Java-API)
