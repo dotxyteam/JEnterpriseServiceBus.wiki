@@ -19,7 +19,7 @@ Enables/disables recurring activation.
 ## Settings
 
 ### Period
-Allows to specify the repetition frequency.
+Allows to specify the repetition frequency as a period (length + time unit). Note that if the period is short enough, multiple executions could overlap. The smallest period actually supported depends on the velocity of the host system.
 
 ### End At
 Allows to specify the end date/time of the repetition.
