@@ -59,5 +59,6 @@ Please follow the links below for more information about:
 # Composite Steps
 * [Loop](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Loop)
 # Other Considerations
+* [Deploying Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Deploying-Solutions)
 * [Plugins](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plugins)
 * [The Java API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Java-API)
