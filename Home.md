@@ -1,6 +1,8 @@
 Welcome to the JEnterpriseServiceBus wiki!
 
-# Concepts
+# Table Of Contents
+
+## Concepts
 
 * JESB allows to develop one **solution** at a time.
 * Each **solution** is composed of **plans** and **resources** organized into **folders**.
@@ -12,7 +14,7 @@ Please follow the links below for more information about:
 * [Plans](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan)
 * [Folders](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder)
 
-# Built-in Ressources
+## Built-in Ressources
   * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
   * [JDBC Connection](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/JDBC-Connection)
   * [XSD](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/XSD)
@@ -27,7 +29,7 @@ Please follow the links below for more information about:
   * [Read Command Line](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Read-Command-Line%22-Activator)
   * [Receive REST Request](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Receive-REST-Request%22-Activator)
   * [Receive SOAP Request](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Receive-SOAP-Request%22-Activator)
-# Built-in Operations 
+## Built-in Operations 
 * "General" Palette
   * [Do Nothing](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Do-Nothing%22--Operation)
   * [Log](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Log%22-Operation)
@@ -56,9 +58,9 @@ Please follow the links below for more information about:
   * [Call REST API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-REST-API%22-Operation)
 * SOAP
   * [Call SOAP Web Service](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-SOAP-Web-Service%22-Operation)
-# Composite Steps
+## Composite Steps
 * [Loop](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Loop)
-# Other Considerations
+## Other Considerations
 * [Deploying Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Deploying-Solutions)
 * [Plugins](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plugins)
 * [The Java API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Java-API)
