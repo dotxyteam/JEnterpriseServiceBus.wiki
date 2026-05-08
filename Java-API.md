@@ -5,7 +5,7 @@ The required Maven dependency is as follows:
     <dependency>
     <groupId>com.github.dotxyteam</groupId>
     <artifactId>j-enterprise-service-bus</artifactId>
-    <version>LATEST</version>
+    <version>0.9.5</version>
     </dependency>
 
 The following class demonstrates the use of this API: 
