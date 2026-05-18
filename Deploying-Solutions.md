@@ -2,11 +2,11 @@ To run a solution in the target environment (other than the development environm
 
 * on Windows: 
 
-`j-enterprise-service-bus.exe path-to-solution.zip --env-settings path-to-env-settings.properties --run-solution`
+`j-enterprise-service-bus-cmd.exe path-to-solution.zip --env-settings path-to-env-settings.properties --run-solution`
 
 * on Linux: 
 
-`./j-enterprise-service-bus-cmd path-to-solution.zip --env-settings path-to-env-settings.properties --run-solution`
+`./j-enterprise-service-bus path-to-solution.zip --env-settings path-to-env-settings.properties --run-solution`
 
 The files ***j-enterprise-service-bus.l4j.ini*** and ***j-enterprise-service-bus.l4j-cmd.ini*** contained in the installation directory allow to control the JVM options and system properties for the two programs (GUI and CMD).
 Example of content:
