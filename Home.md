@@ -50,8 +50,8 @@ Welcome to the JEnterpriseServiceBus wiki!
   * [Call SOAP Web Service](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Call-SOAP-Web-Service%22-Operation)
 ## Composite Steps
 * [Loop](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Loop)
-## [Environment Settings](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Environment-Settings)
 ## Other Considerations
+* [Environment Settings](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Environment-Settings)
 * [Deploying Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Deploying-Solutions)
 * [Plugins](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plugins)
 * [The Java API](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Java-API)
