@@ -2,7 +2,7 @@ To run a solution in the target environment (other than the development environm
 
 * on Windows: 
 
-`j-enterprise-service-bus-cmd.exe path-to-solution.zip --env-settings path-to-env-settings.properties --run-solution`
+`j-enterprise-service-bus.exe path-to-solution.zip --env-settings path-to-env-settings.properties --run-solution`
 
 * on Linux: 
 
