@@ -7,11 +7,11 @@ Welcome to the JEnterpriseServiceBus wiki!
 ## Built-in Ressources
   * [Shared Struture](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Shared-Struture)
   * [JDBC Connection](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/JDBC-Connection)
+  * [Text Format](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Text-Format)
   * [XSD](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/XSD)
   * [OpenAPI Description](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/OpenAPI-Description)
   * [WSDL](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/WSDL)
   * [HTTP Server](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/HTTP-Server)
-  * [Text Format](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Text-Format)
 ## Built-in Activators
   * [Launch At Startup](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Launch-At-Startup%22-Activator)
   * [(Sub‐Plan)](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Sub%E2%80%90Plan%22-Activator)
