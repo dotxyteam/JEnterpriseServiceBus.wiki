@@ -42,6 +42,9 @@ Welcome to the JEnterpriseServiceBus wiki!
   * [JDBC Update](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Update%22-Operation)
   * [JDBC Generic](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Generic%22-Operation)
   * [JDBC Procedure Call](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22JDBC-Procedure-Call%22-Operation)
+* "Text Format" Palette
+  * [Parse Text](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Parse-Text%22-Operation)
+  * [Render Text](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Render-Text%22-Operation)
 * "XML" Palette
   * [Parse XML](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Parse-XML%22-Operation)
   * [Generate XML](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Generate-XML%22-Operation)
