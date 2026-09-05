@@ -1,4 +1,4 @@
-Contains the specification for parsing or rendering a text string using the [Parse Text](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Parse-Text) and [Render Text](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Render-Text) operations.
+Contains the specification for parsing or rendering a text string using the [Parse Text](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Parse-Text%22-Operation) and [Render Text](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/%22Render-Text%22-Operation) operations.
 
 # General
 
