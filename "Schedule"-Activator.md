@@ -13,7 +13,7 @@ Allows to define the time zone to consider.
 
 # Repetition
 
-# Enable
+# Enabled
 Enables/disables recurring activation.
 
 ## Settings
