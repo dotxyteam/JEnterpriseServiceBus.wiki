@@ -1,7 +1,7 @@
 Transitions are used to connect two operations in order to represent the execution flow of the plan from one operation to the other.
 
 ## Adding a transition
-You can add a transition in one of the following ways:
+You can add a transition in this way:
 Click the "Connect" icon located above the operations palette in the top-right corner.
 Drag and drop from the starting operation to the destination operation in order to create the transition.
 
