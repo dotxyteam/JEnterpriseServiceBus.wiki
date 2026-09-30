@@ -2,11 +2,11 @@ Transitions are used to connect two operations in order to represent the executi
 
 ## Adding a transition
 You can add a transition in this way:
-Click the "Connect" icon located above the operations palette in the top-right corner.
+Click the "Connect" icon located above the operations palette at the top-right.
 Drag and drop from the starting operation to the destination operation in order to create the transition.
 
 ## Configuring a transition
-Once the transition is created, specify its configuration details in the detail view at the bottom right:
+Once the transition is created, specify its configuration details in the details view at the bottom right:
 
 ### Label
 Add a label for the transition; this will be visible in the diagram.
@@ -21,7 +21,7 @@ This transition is taken unconditionally. If the operation completes successfull
 Specify a custom condition using the expression editor. If the operation completes successfully and the condition evaluates to true, the transition to the target operation is taken.
 
 #### Success without matching condition (Else)
-This transition is taken when the operation completes successfully, but only if no other transition is taken. This option is useful when multiple conditional transitions are drawn to other activities. This condition type allows you to handle cases not covered by the conditions of other transitions.
+This transition is taken when the operation completes successfully, but only if no other transition is taken. This option is useful when multiple conditional transitions are drawn to other operations. This condition type allows you to handle cases not covered by the conditions of other transitions.
 
 #### Error (Exception)
-Error transitions are taken when an error occurs during the processing of an operation or a composite. When an operation or a composite generates an error, none of the success conditions are taken into account; only the error transition is executed.
+Error transitions are taken when an exception is thrown during the processing of an operation and the exception is an instance of the given exception class. When an operation generates such an error, none of the success conditions are taken into account; only the error transition is executed.
