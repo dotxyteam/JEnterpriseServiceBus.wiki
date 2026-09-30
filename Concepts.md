@@ -2,3 +2,4 @@
 * Each **solution** is composed of [plans](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plan) and **resources** organized into [folders](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Folder).
 * Each **plan** has its own activation mode (**activator**).
 * **Resources** are shared configurations referenced by **plans** or other **resources**.
+* Plans consist of operations linked by transitions.
