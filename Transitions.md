@@ -14,7 +14,7 @@ Add a label for the transition; this will be visible in the diagram.
 ### Condition type
 Select the condition type for the chosen transition. Condition types for a transition are:
 
-### Success (default)
+#### Success (default)
 This transition is taken unconditionally. If the operation completes successfully, the flow always proceeds to the operation pointed to by the transition. This is the default condition for transitions.
 
 ### Success with condition (If)
