@@ -17,11 +17,11 @@ Select the condition type for the chosen transition. Condition types for a trans
 #### Success (default)
 This transition is taken unconditionally. If the operation completes successfully, the flow always proceeds to the operation pointed to by the transition. This is the default condition for transitions.
 
-### Success with condition (If)
+#### Success with condition (If)
 Specify a custom condition using the expression editor. If the operation completes successfully and the condition evaluates to true, the transition to the target operation is taken.
 
-### Success without matching condition (Else)
+#### Success without matching condition (Else)
 This transition is taken when the operation completes successfully, but only if no other transition is taken. This option is useful when multiple conditional transitions are drawn to other activities. This condition type allows you to handle cases not covered by the conditions of other transitions.
 
-### Error (Exception)
+#### Error (Exception)
 Error transitions are taken when an error occurs during the processing of an operation or a composite. When an operation or a composite generates an error, none of the success conditions are taken into account; only the error transition is executed.
