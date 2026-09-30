@@ -55,6 +55,7 @@ Welcome to the JEnterpriseServiceBus wiki!
 ## Composite Steps
 * [Loop](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Loop)
 ## Other Considerations
+* [Transitions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Transitions)
 * [Environment Settings](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Environment-Settings)
 * [Deploying Solutions](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Deploying-Solutions)
 * [Plugins](https://github.com/dotxyteam/JEnterpriseServiceBus/wiki/Plugins)
